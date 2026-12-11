@@ -1,2 +1,17 @@
-# Xbox-Cursors-for-Windows
-Custom Windows mouse cursor pack recreated from the native Xbox One &amp; Xbox Series X|S console interface.
+## 📥 How to Install (English)
+1. Download the `.zip` file from the **[Releases](../../releases)** section.
+2. Extract the folder anywhere on your PC.
+3. Right-click on **`Install.inf`** and select **Install** *(in Windows 11, click **Show more options** > **Install**)*.
+4. Press **`Win + R`**, type **`main.cpl`**, and press **Enter**.
+5. Go to the **Pointers** tab at the top of the window.
+6. Select **Xbox** from the **Scheme** dropdown menu and click **Apply** > **OK**.
+
+---
+
+## 📥 Cómo instalar (Español)
+1. Descarga el archivo `.zip` desde la sección **[Releases](../../releases)**.
+2. Extrae la carpeta en cualquier lugar de tu PC.
+3. Haz clic derecho sobre **`Install.inf`** y selecciona **Instalar** *(en Windows 11, haz clic en **Mostrar más opciones** > **Instalar**)*.
+4. Presiona **`Win + R`**, escribe **`main.cpl`** y pulsa **Intro**.
+5. Ve a la pestaña **Punteros** en la parte superior de la ventana.
+6. Selecciona **Xbox** en el menú desplegable **Esquema** y haz clic en **Aplicar** > **Aceptar**.
