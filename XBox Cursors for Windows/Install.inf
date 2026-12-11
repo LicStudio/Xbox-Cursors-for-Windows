@@ -1,0 +1,52 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%Text%,%10%\%CUR_DIR%\%Hand%,%10%\%CUR_DIR%\%Unavailiable%,%10%\%CUR_DIR%\%Vert%,%10%\%CUR_DIR%\%Horz%,%10%\%CUR_DIR%\%Dgn1%,%10%\%CUR_DIR%\%Dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+
+[Scheme.Cur]
+"%pointer%"
+"%help%"
+"%work%"
+"%busy%"
+"%cross%"
+"%Text%"
+"%Hand%"
+"%Unavailiable%"
+"%Vert%"
+"%Horz%"
+"%Dgn1%"
+"%Dgn2%"
+"%move%"
+"%alternate%"
+"%link%"
+"%pin%"
+"%person%"
+
+[Strings]
+CUR_DIR       = "Cursors\Xbox"
+SCHEME_NAME   = "Xbox"
+pointer       = "xbox_arrow.cur"
+help          = "xbox_helpsel.cur"
+work          = "xbox_working.ani"
+busy          = "xbox_busy.ani"
+cross         = "xbox_cross.cur"
+Text          = "xbox_beam.cur"
+Hand          = "xbox_pen.cur"
+Unavailiable  = "xbox_unavail.cur"
+Vert          = "xbox_ns.cur"
+Horz          = "xbox_ew.cur"
+Dgn1          = "xbox_nwse.cur"
+Dgn2          = "xbox_nesw.cur"
+move          = "xbox_move.cur"
+alternate     = "xbox_up.cur"
+link          = "xbox_link.cur"
+pin           = "xbox_pin.cur"
+person        = "xbox_person.cur"
