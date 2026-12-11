@@ -1,3 +1,5 @@
+![Preview](preview.png)
+
 ## 📥 How to Install (English)
 1. Download the `.zip` file from the **[Releases](../../releases)** section.
 2. Extract the folder anywhere on your PC.
